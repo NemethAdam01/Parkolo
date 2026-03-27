@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.5 on win32)" generated="2026-03-27T09:44:26.092381" rpa="false" schemaversion="5">
+<suite id="s1" name="Parkolo" source="C:\Users\NemethAdam\Desktop\20260327\Parkolo">
+<suite id="s1-s1" name="02" source="C:\Users\NemethAdam\Desktop\20260327\Parkolo\02.robot">
+<test id="s1-s1-t1" name="Uj autok felvitele" line="7">
+<kw name="Login" owner="login">
+<kw name="Open Browser" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:26.249455" level="INFO">Opening browser 'chrome' to base url 'https://parking-garage-app.netlify.app/'.</msg>
+<arg>https://parking-garage-app.netlify.app/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-27T09:44:26.249217" elapsed="1.010484"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:27.260260" level="INFO">Clicking element 'class:primary'.</msg>
+<arg>class:primary</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:27.259917" elapsed="0.043093"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="Selenium2Library">
+<arg>id:email</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-27T09:44:27.303235" elapsed="0.220956"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:27.524600" level="INFO">Typing text 'nemeth.adam@diak.szbi-pg.hu' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>nemeth.adam@diak.szbi-pg.hu</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:27.524365" elapsed="0.054455"/>
+</kw>
+<kw name="Input Password" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:27.579251" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-03-27T09:44:27.595901" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>asdasd123</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:27.578990" elapsed="0.039819"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:27.619216" level="INFO">Clicking element 'id:login-button'.</msg>
+<arg>id:login-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:27.618977" elapsed="0.032247"/>
+</kw>
+<status status="PASS" start="2026-03-27T09:44:26.248529" elapsed="1.402901"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-27T09:44:29.652805" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-27T09:44:27.651785" elapsed="2.001579"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:29.655507" level="INFO">Clicking element 'id:cars-navbarlink'.</msg>
+<arg>id:cars-navbarlink</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:29.654435" elapsed="0.048030"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-27T09:44:30.703844" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-27T09:44:29.702728" elapsed="1.001824"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:30.706736" level="INFO">Clicking element 'class:add-button'.</msg>
+<arg>class:add-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:30.705721" elapsed="0.047995"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-27T09:44:31.754608" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-27T09:44:30.753975" elapsed="1.000849"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:31.755568" level="INFO">Typing text 'Skoda' into text field 'id:brand'.</msg>
+<arg>id:brand</arg>
+<arg>Skoda</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:31.755278" elapsed="0.047415"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:31.803646" level="INFO">Typing text 'Octavia' into text field 'id:model'.</msg>
+<arg>id:model</arg>
+<arg>Octavia</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:31.803166" elapsed="0.039923"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:31.843625" level="INFO">Typing text '2015' into text field 'id:year'.</msg>
+<arg>id:year</arg>
+<arg>2015</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:31.843369" elapsed="0.037374"/>
+</kw>
+<kw name="Input Text" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:31.881383" level="INFO">Typing text 'ABC-123' into text field 'id:licensePlate'.</msg>
+<arg>id:licensePlate</arg>
+<arg>ABC-123</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:31.881132" elapsed="0.042927"/>
+</kw>
+<kw name="Click Element" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:31.924553" level="INFO">Clicking element 'class:submit-button'.</msg>
+<arg>class:submit-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-27T09:44:31.924314" elapsed="0.032371"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-03-27T09:44:33.957896" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-03-27T09:44:31.957004" elapsed="2.001993"/>
+</kw>
+<kw name="Page Should Contain" owner="Selenium2Library">
+<msg time="2026-03-27T09:44:33.986934" level="INFO">Current page contains text 'Skoda Octavia'.</msg>
+<arg>Skoda Octavia</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-03-27T09:44:33.960984" elapsed="0.026308"/>
+</kw>
+<status status="PASS" start="2026-03-27T09:44:26.246638" elapsed="7.740959"/>
+</test>
+<status status="PASS" start="2026-03-27T09:44:26.125064" elapsed="7.865187"/>
+</suite>
+<status status="PASS" start="2026-03-27T09:44:26.095631" elapsed="7.896596"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Parkolo" id="s1" pass="1" fail="0" skip="0">Parkolo</stat>
+<stat name="02" id="s1-s1" pass="1" fail="0" skip="0">Parkolo.02</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
